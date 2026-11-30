@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: MetadataProps): Promise<Metad
 }
 
 // Enable static generation with revalidation for the homepage
-export const revalidate = 3600; // Revalidate every hour
+export const revalidate = 86400; // Revalidate once a day: content only changes on deploy, hourly ISR writes were the top Vercel usage line
 export const dynamic = "force-static";
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {

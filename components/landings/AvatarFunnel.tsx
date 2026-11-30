@@ -17,7 +17,7 @@ async function fetchAvatarFunnelSvg(seedNonce: string): Promise<string | null> {
         ? { cache: "no-store" }
         : {
             // Cache for 1 hour
-            next: { revalidate: 3600 }
+            next: { revalidate: 86400 }
           }
     );
 

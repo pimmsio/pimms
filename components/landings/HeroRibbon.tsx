@@ -18,7 +18,7 @@ async function fetchHeroRibbonSvg(seedNonce: string, locale: string): Promise<st
         ? { cache: "no-store" }
         : {
           // Cache for 1 hour
-          next: { revalidate: 3600 }
+          next: { revalidate: 86400 }
         }
     );
 

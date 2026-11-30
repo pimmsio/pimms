@@ -102,7 +102,7 @@ export async function generateStaticParams() {
 }
 
 // Enable static generation with revalidation for blog posts
-export const revalidate = 3600; // Revalidate every hour
+export const revalidate = 86400; // Revalidate once a day: content only changes on deploy, hourly ISR writes were the top Vercel usage line
 export const dynamic = "force-static";
 
 export async function generateMetadata({ params }: MetadataProps) {
