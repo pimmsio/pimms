@@ -292,6 +292,11 @@ export const Footer = async ({
                     {t("footer.company.contact-sales")}
                   </Link>
                 </li>
+                <li>
+                  <a href="https://alesarfati.com" target="_blank" rel="noopener" className={linkClass}>
+                    {t("footer.company.made-by")}
+                  </a>
+                </li>
               </ul>
 
               <h3 className="text-gray-900 font-semibold text-xs uppercase tracking-wider mb-4 mt-8">
